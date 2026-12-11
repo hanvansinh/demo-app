@@ -7,7 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 class HelloControllerTest {
     @Test
     void returnsGreeting() {
-        assertEquals("Hi, Sinh!", new HelloController().hello("Sinh"));
+        assertEquals("Hello, Sinh!", new HelloController().hello("Sinh"));
     }
 
     @Test
